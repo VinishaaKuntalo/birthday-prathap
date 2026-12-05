@@ -110,9 +110,8 @@ button{font:inherit;color:inherit}
 <article class="letter">
 <figure class="clipphoto" style="margin:0"><img src="img/dressed.jpg" alt="The two of us dressed up"></figure>
 <h2>Dear Prathap,</h2>
-<p>Happy birthday! I wanted to make you something you could open more than once.</p>
-<p>You are my favourite human. Thank you for bearing with me, for every laugh, every piece of good advice, and every day you made brighter.</p>
-<p>From the Niagara trip to the endless coffee runs, you made ordinary days feel like a celebration. I won't forget them.</p>
+<p>Happy birthday!</p>
+<p>You are my favourite human. Through friendships, breakups, magic mushroom fun, and the chess games you lost to me, you guided me wherever I needed it. Thank you for everything.</p>
 <p>I hope this year is a great one.</p>
 <p class="sign">Vinishaa</p>
 <span class="wax" aria-hidden="true">V</span>
@@ -149,13 +148,16 @@ button{font:inherit;color:inherit}
 <h2 class="head script" style="font-size:clamp(44px,11vw,64px);white-space:nowrap">never growing up</h2>
 <p class="sub">the evidence, in no particular order</p>
 <div class="strip" id="strip"></div>
-<p class="note">promise we keep being this silly. the hiding from cameras, the inside jokes, all of it.</p>
+<p class="note">promise we keep being this silly.</p>
 <i class="sp"></i></section>
 
 <!-- ============ LITTLE NOTES ============ -->
 <section class="page" id="pn" aria-label="Little notes"><i class="sp"></i>
 <style>
 .nrow{display:flex;align-items:center;gap:14px;width:min(430px,92vw);margin:0 0 18px}
+
+.heartf{position:fixed;bottom:30vh;z-index:60;pointer-events:none;font-size:22px;color:#E8384F;animation:hup 2.6s ease-out forwards}
+@keyframes hup{0%{transform:translateY(0) scale(.5);opacity:0}15%{opacity:1}100%{transform:translateY(-52vh) translateX(var(--dx)) scale(1.2) rotate(var(--rot));opacity:0}}
 .nnote{flex:1 1 0;margin:0;padding:16px 14px;background:#FBF8F2 url(img/crinkle.jpg) center/240px;box-shadow:0 10px 20px rgba(0,0,0,.38);transform:rotate(var(--r));font-family:Caveat,cursive;font-size:clamp(18px,4.8vw,21px);line-height:1.22;color:#2A1A1A}
 </style>
 <h2 class="head script" style="font-size:clamp(44px,11vw,64px)">little notes</h2>
@@ -344,6 +346,14 @@ const sfx = (k) => { try {
 } catch (e) {} };
 $('snd').addEventListener('click', () => { soundOn = !soundOn; $('snd').textContent = soundOn ? '\u266B' : '\u2715'; $('snd').setAttribute('aria-label', soundOn ? 'Sound is on' : 'Sound is off'); if (soundOn) sfx('flip'); });
 document.querySelector('.giftwrap input').addEventListener('change', (e) => { if (e.target.checked) sfx('pop'); });
+const hearts = (n) => {
+  if (lite) return;
+  const g = ['♥', '♥', '❤', '✦', '♡'], c = ['#E8384F', '#F3DCD6', '#E9BE52', '#FF8FA3'];
+  for (let i = 0; i < n; i++) { const h = document.createElement('span'); h.className = 'heartf'; h.textContent = g[i % 5]; h.style.left = (20 + Math.random() * 60) + 'vw'; h.style.color = c[i % 4]; h.style.setProperty('--dx', (Math.random() * 120 - 60) + 'px'); h.style.setProperty('--rot', (Math.random() * 60 - 30) + 'deg'); h.style.animationDelay = (Math.random() * .9) + 's'; document.body.appendChild(h); setTimeout(() => h.remove(), 4200); }
+};
+let gtimer;
+document.querySelector('.giftwrap input').addEventListener('change', (e) => { clearInterval(gtimer); if (e.target.checked) { confetti(90); hearts(26); let k = 0; gtimer = setInterval(() => { hearts(7); if (++k > 5) clearInterval(gtimer); }, 900); } });
+
 
 let lite = false;
 try { lite = matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2); } catch (e) {}
@@ -389,7 +399,7 @@ const wall = [
   ['dressed.jpg', 'graduation', '50% 25%'], ['ride.jpg', 'niagara trip', '50% 35%'], ['mirror.jpg', 'two cuties, one mirror', '50% 12%'],
   ['coffee.jpg', 'coffee first', '50% 28%'], ['sunny.jpg', 'sunny days like this', '50% 32%'], ['store.jpg', 'mirror, mirror on the wall, who’s the cutest of them all?', '50% 40%']
 ];
-const strip = [['bottle.jpg', 'exhibit A: the taagubothu', '50% 30%'], ['hide.jpg', 'stop being shy, you cutie', '50% 62%'], ['tree.jpg', 'camera shy, as always', '50% 40%'], ['avatars.jpg', 'us, avatar edition', '50% 25%']];
+const strip = [['bottle.jpg', 'exhibit A: the taagubothu', '50% 30%'], ['hide.jpg', 'stop being shy, you cutie', '50% 62%'], ['tree.jpg', 'camera shy, as always', '50% 40%']];
 const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const pol = ([f, c, p], i) => `<button class="pol" style="--r:${[-3, 2, -2, 3, -1.5, 2.5][i % 6]}deg" data-src="img/${f}" data-cap="${esc(c)}"><img src="img/${f}" alt="${esc(c)}" loading="lazy" style="object-position:${p}"><span>${esc(c)}</span></button>`;
 $('wall').innerHTML = wall.map(pol).join('');
