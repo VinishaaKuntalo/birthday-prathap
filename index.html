@@ -129,7 +129,7 @@ button{font:inherit;color:inherit}
 .pol img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
 .pol span{display:block;padding:6px 2px 9px;font-family:Caveat,cursive;font-size:clamp(15px,3.8vw,19px);line-height:1.1;color:#2A1A1A}
 .pol::before{content:"";position:absolute;left:50%;top:-9px;width:46px;height:16px;margin-left:-23px;background:rgba(236,214,206,.85);transform:rotate(calc(var(--r) * -2))}
-@media(max-width:560px){.wall{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.wall{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 10px}.wall .pol span{font-size:13px;padding:5px 1px 7px}.wall .pol{padding:5px 5px 0}}
 .trail{position:fixed;width:90px;pointer-events:none;z-index:1;padding:4px 4px 12px;background:#fff;box-shadow:0 6px 14px rgba(0,0,0,.35);animation:trail 1.6s ease-out forwards}
 .trail img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
 @keyframes trail{0%{opacity:0;transform:translate(-50%,-50%) scale(.6) rotate(var(--r))}15%{opacity:1}100%{opacity:0;transform:translate(-50%,-30%) scale(1) rotate(var(--r))}}
@@ -143,10 +143,10 @@ button{font:inherit;color:inherit}
 <section class="page" id="p3" aria-label="Never growing up"><i class="sp"></i>
 <style>
 .strip{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;width:min(640px,94vw)}
-.strip .pol{width:min(260px,42vw)}
-.note{width:min(420px,90vw);margin:26px auto 0;padding:18px 22px;background:#FFF3B8;box-shadow:0 10px 20px rgba(0,0,0,.35);transform:rotate(1.5deg);font-family:Caveat,cursive;font-size:22px;line-height:1.3;color:#2A1A1A;text-align:center}
+.strip .pol{width:min(168px,40vw)}.strip{gap:14px 16px}
+.note{width:min(420px,90vw);margin:20px auto 0;padding:12px 18px;background:#FFF3B8;box-shadow:0 10px 20px rgba(0,0,0,.35);transform:rotate(1.5deg);font-family:Caveat,cursive;font-size:20px;line-height:1.25;color:#2A1A1A;text-align:center}
 </style>
-<h2 class="head script">never growing up</h2>
+<h2 class="head script" style="font-size:clamp(44px,11vw,64px);white-space:nowrap">never growing up</h2>
 <p class="sub">the evidence, in no particular order</p>
 <div class="strip" id="strip"></div>
 <p class="note">promise we keep being this silly. the hiding from cameras, the inside jokes, all of it.</p>
@@ -155,12 +155,12 @@ button{font:inherit;color:inherit}
 <!-- ============ LITTLE NOTES ============ -->
 <section class="page" id="pn" aria-label="Little notes"><i class="sp"></i>
 <style>
-.nrow{display:flex;align-items:center;gap:16px;width:min(460px,92vw);margin:0 0 26px}
-.nnote{flex:1 1 0;margin:0;padding:16px 14px;background:#FBF8F2 url(img/crinkle.jpg) center/240px;box-shadow:0 10px 20px rgba(0,0,0,.38);transform:rotate(var(--r));font-family:Caveat,cursive;font-size:clamp(19px,5vw,22px);line-height:1.25;color:#2A1A1A}
+.nrow{display:flex;align-items:center;gap:14px;width:min(430px,92vw);margin:0 0 18px}
+.nnote{flex:1 1 0;margin:0;padding:16px 14px;background:#FBF8F2 url(img/crinkle.jpg) center/240px;box-shadow:0 10px 20px rgba(0,0,0,.38);transform:rotate(var(--r));font-family:Caveat,cursive;font-size:clamp(18px,4.8vw,21px);line-height:1.22;color:#2A1A1A}
 </style>
-<h2 class="head script">little notes</h2>
-<p class="sub">a few things I never said out loud</p>
-<div class="nrow" style="flex-direction:row"><div style="flex:0 0 46%"><button class="pol" style="--r:-3deg" data-src="img/ride.jpg" data-cap="niagara trip"><img src="img/ride.jpg" alt="The two of us on the Niagara trip" loading="lazy" style="object-position:50% 35%"><span>niagara trip</span></button></div><p class="nnote" style="--r:3deg">the views, the bad jokes, and somehow we never ran out of things to say.</p></div><div class="nrow" style="flex-direction:row-reverse"><div style="flex:0 0 46%"><button class="pol" style="--r:3deg" data-src="img/coffee.jpg" data-cap="coffee first"><img src="img/coffee.jpg" alt="Selfie at a coffee shop" loading="lazy" style="object-position:50% 28%"><span>coffee first</span></button></div><p class="nnote" style="--r:-3deg">every coffee run turned into a two-hour talk. I would happily do those again.</p></div><div class="nrow" style="flex-direction:row"><div style="flex:0 0 46%"><button class="pol" style="--r:-2deg" data-src="img/hide.jpg" data-cap="stop being shy, you cutie"><img src="img/hide.jpg" alt="Him hiding his face" loading="lazy" style="object-position:50% 62%"><span>stop being shy, you cutie</span></button></div><p class="nnote" style="--r:2deg">you can hide from the camera, but you can't hide how cute you are.</p></div>
+<h2 class="head script" style="font-size:clamp(44px,11vw,64px)">little notes</h2>
+<p class="sub" style="margin-bottom:16px">a few things I never said out loud</p>
+<div class="nrow" style="flex-direction:row"><div style="flex:0 0 38%"><button class="pol" style="--r:-3deg" data-src="img/ride.jpg" data-cap="niagara trip"><img src="img/ride.jpg" alt="The two of us on the Niagara trip" loading="lazy" style="object-position:50% 35%"><span>niagara trip</span></button></div><p class="nnote" style="--r:3deg">the views, the bad jokes, and somehow we never ran out of things to say.</p></div><div class="nrow" style="flex-direction:row-reverse"><div style="flex:0 0 38%"><button class="pol" style="--r:3deg" data-src="img/coffee.jpg" data-cap="coffee first"><img src="img/coffee.jpg" alt="Selfie at a coffee shop" loading="lazy" style="object-position:50% 28%"><span>coffee first</span></button></div><p class="nnote" style="--r:-3deg">every coffee run turned into a two-hour talk. I would happily do those again.</p></div><div class="nrow" style="flex-direction:row"><div style="flex:0 0 38%"><button class="pol" style="--r:-2deg" data-src="img/hide.jpg" data-cap="stop being shy, you cutie"><img src="img/hide.jpg" alt="Him hiding his face" loading="lazy" style="object-position:50% 62%"><span>stop being shy, you cutie</span></button></div><p class="nnote" style="--r:2deg">you can hide from the camera, but you can't hide how cute you are.</p></div>
 <i class="sp"></i></section>
 
 <!-- ============ VOICE NOTES ============ -->
@@ -240,6 +240,8 @@ button{font:inherit;color:inherit}
 .giftwrap{display:block;width:min(280px,72vw);margin:70px auto 0;cursor:pointer;position:relative;text-align:center;-webkit-tap-highlight-color:transparent}
 .giftwrap input{position:absolute;opacity:0;width:1px;height:1px}
 .giftwrap svg{display:block;width:100%;overflow:visible;filter:drop-shadow(0 14px 18px rgba(0,0,0,.4))}
+.giftwrap .gchoc{transition:transform .8s .3s cubic-bezier(.3,1.3,.4,1),opacity .4s .3s;transform:translateY(30px);opacity:0}
+.giftwrap input:checked~svg .gchoc{transform:translateY(-16px);opacity:1}
 .giftwrap .lid{transition:transform .7s cubic-bezier(.3,1.5,.5,1),opacity .6s .15s;transform-box:fill-box}
 .giftwrap input:checked~svg .lid{transform:translateY(-70px) rotate(-6deg);opacity:0}
 .giftwrap .gcard{transition:transform .9s .15s cubic-bezier(.3,1.3,.4,1),opacity .4s .15s;transform:translateY(40px);opacity:0}
@@ -253,11 +255,11 @@ button{font:inherit;color:inherit}
 .giftwrap input:checked~.gmsg.a{opacity:0}.giftwrap input:checked~.gmsg.b{opacity:1}
 </style>
 <h2 class="head script">one more thing</h2>
-<p class="sub">a little something for you</p>
+<p class="sub">a teddy and some chocolates</p>
 <label class="giftwrap">
 <input type="checkbox" aria-label="Open the gift">
 <svg viewBox="0 0 240 230" aria-hidden="true">
-<g class="gcard"><g fill="#B5764A" stroke="#7A4A2A" stroke-width="2"><circle cx="86" cy="38" r="13"></circle><circle cx="154" cy="38" r="13"></circle><ellipse cx="120" cy="125" rx="40" ry="46"></ellipse><circle cx="76" cy="104" r="14"></circle><circle cx="164" cy="104" r="14"></circle><circle cx="120" cy="64" r="36"></circle></g><g fill="#F1C99B"><circle cx="86" cy="38" r="7"></circle><circle cx="154" cy="38" r="7"></circle><ellipse cx="120" cy="76" rx="16" ry="12"></ellipse><ellipse cx="120" cy="128" rx="24" ry="30"></ellipse></g><circle cx="108" cy="58" r="4" fill="#2A1A1A"></circle><circle cx="132" cy="58" r="4" fill="#2A1A1A"></circle><circle cx="109.5" cy="56.5" r="1.3" fill="#fff"></circle><circle cx="133.5" cy="56.5" r="1.3" fill="#fff"></circle><ellipse cx="120" cy="69" rx="5" ry="3.6" fill="#2A1A1A"></ellipse><path d="M112 77 Q120 85 128 77" fill="none" stroke="#2A1A1A" stroke-width="2" stroke-linecap="round"></path><ellipse cx="98" cy="70" rx="6" ry="4" fill="#F59DB0" opacity=".7"></ellipse><ellipse cx="142" cy="70" rx="6" ry="4" fill="#F59DB0" opacity=".7"></ellipse><path d="M120 96 L100 88 L100 106Z M120 96 L140 88 L140 106Z" fill="#C41E3A" stroke="#7E0E1E" stroke-width="1.5"></path><circle cx="120" cy="96" r="4" fill="#A3121F"></circle><path d="M120 150 C98 134 106 118 120 128 C134 118 142 134 120 150Z" fill="#E23F5E" stroke="#A8132F" stroke-width="2"></path></g>
+<g class="gchoc"><g transform="translate(32 104) rotate(-10) scale(1.35)"><circle r="12" fill="#E9BE52" stroke="#7A5A1E" stroke-width="1.2"></circle><circle r="8.5" fill="#4A2A1E"></circle><path d="M-5 -1 Q0 -6 5 -1 Q0 4 -5 -1" fill="none" stroke="#8A5A3C" stroke-width="1.6" stroke-linecap="round"></path><circle cx="-3" cy="-4" r="1.6" fill="#fff" opacity=".5"></circle></g><g transform="translate(54 110) rotate(8) scale(1.35)"><circle r="12" fill="#C41E3A" stroke="#7A5A1E" stroke-width="1.2"></circle><circle r="8.5" fill="#4A2A1E"></circle><path d="M-5 -1 Q0 -6 5 -1 Q0 4 -5 -1" fill="none" stroke="#8A5A3C" stroke-width="1.6" stroke-linecap="round"></path><circle cx="-3" cy="-4" r="1.6" fill="#fff" opacity=".5"></circle></g><g transform="translate(208 104) rotate(10) scale(1.35)"><circle r="12" fill="#C41E3A" stroke="#7A5A1E" stroke-width="1.2"></circle><circle r="8.5" fill="#4A2A1E"></circle><path d="M-5 -1 Q0 -6 5 -1 Q0 4 -5 -1" fill="none" stroke="#8A5A3C" stroke-width="1.6" stroke-linecap="round"></path><circle cx="-3" cy="-4" r="1.6" fill="#fff" opacity=".5"></circle></g><g transform="translate(186 110) rotate(-8) scale(1.35)"><circle r="12" fill="#E9BE52" stroke="#7A5A1E" stroke-width="1.2"></circle><circle r="8.5" fill="#4A2A1E"></circle><path d="M-5 -1 Q0 -6 5 -1 Q0 4 -5 -1" fill="none" stroke="#8A5A3C" stroke-width="1.6" stroke-linecap="round"></path><circle cx="-3" cy="-4" r="1.6" fill="#fff" opacity=".5"></circle></g></g><g class="gcard"><g fill="#B5764A" stroke="#7A4A2A" stroke-width="2"><circle cx="86" cy="38" r="13"></circle><circle cx="154" cy="38" r="13"></circle><ellipse cx="120" cy="125" rx="40" ry="46"></ellipse><circle cx="76" cy="104" r="14"></circle><circle cx="164" cy="104" r="14"></circle><circle cx="120" cy="64" r="36"></circle></g><g fill="#F1C99B"><circle cx="86" cy="38" r="7"></circle><circle cx="154" cy="38" r="7"></circle><ellipse cx="120" cy="76" rx="16" ry="12"></ellipse><ellipse cx="120" cy="128" rx="24" ry="30"></ellipse></g><circle cx="108" cy="58" r="4" fill="#2A1A1A"></circle><circle cx="132" cy="58" r="4" fill="#2A1A1A"></circle><circle cx="109.5" cy="56.5" r="1.3" fill="#fff"></circle><circle cx="133.5" cy="56.5" r="1.3" fill="#fff"></circle><ellipse cx="120" cy="69" rx="5" ry="3.6" fill="#2A1A1A"></ellipse><path d="M112 77 Q120 85 128 77" fill="none" stroke="#2A1A1A" stroke-width="2" stroke-linecap="round"></path><ellipse cx="98" cy="70" rx="6" ry="4" fill="#F59DB0" opacity=".7"></ellipse><ellipse cx="142" cy="70" rx="6" ry="4" fill="#F59DB0" opacity=".7"></ellipse><path d="M120 96 L100 88 L100 106Z M120 96 L140 88 L140 106Z" fill="#C41E3A" stroke="#7E0E1E" stroke-width="1.5"></path><circle cx="120" cy="96" r="4" fill="#A3121F"></circle><path d="M120 150 C98 134 106 118 120 128 C134 118 142 134 120 150Z" fill="#E23F5E" stroke="#A8132F" stroke-width="2"></path></g>
 <g class="gwig"><rect x="24" y="112" width="192" height="108" rx="8" fill="#B3122B"></rect><rect x="24" y="112" width="192" height="108" rx="8" fill="none" stroke="#7E0E1E" stroke-width="2"></rect><rect x="108" y="112" width="24" height="108" fill="#E9BE52"></rect>
 <g class="lid"><rect x="14" y="84" width="212" height="38" rx="8" fill="#C41E3A" stroke="#7E0E1E" stroke-width="2"></rect><rect x="108" y="84" width="24" height="38" fill="#E9BE52"></rect><path d="M120 84 C96 52 62 56 70 76 C76 90 104 86 120 84Z" fill="#E9BE52" stroke="#B8902F" stroke-width="2"></path><path d="M120 84 C144 52 178 56 170 76 C164 90 136 86 120 84Z" fill="#E9BE52" stroke="#B8902F" stroke-width="2"></path><circle cx="120" cy="84" r="9" fill="#D9A93A" stroke="#B8902F" stroke-width="2"></circle></g></g>
 </svg>
@@ -332,12 +334,13 @@ function tone(freq, delay, dur, vol) {
   o.type = 'sine'; o.frequency.value = freq; g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
   o.connect(g); g.connect(c.destination); o.start(t); o.stop(t + dur + 0.05);
 }
+const bell = (f, d, v) => { tone(f, d, 0.9, v); tone(f * 2, d, 0.5, v * 0.25); };
 const sfx = (k) => { try {
-  if (k === 'flip') { noise(0.5, 700, 2800, 0.5); tone(880, 0.02, 0.18, 0.05); }
-  else if (k === 'back') { noise(0.5, 2800, 700, 0.5); }
-  else if (k === 'poof') { noise(0.7, 900, 150, 0.7); }
-  else if (k === 'pop') { noise(0.18, 1800, 500, 0.6); [523, 659, 784, 1047].forEach((f, i) => tone(f, 0.08 + i * 0.09, 0.4, 0.12)); }
-  else if (k === 'cut') { noise(0.22, 3500, 1200, 0.5); [659, 784, 988, 1319].forEach((f, i) => tone(f, 0.15 + i * 0.1, 0.5, 0.12)); }
+  if (k === 'flip') { bell(784, 0, 0.05); bell(1175, 0.11, 0.04); }
+  else if (k === 'back') { bell(1175, 0, 0.04); bell(784, 0.11, 0.05); }
+  else if (k === 'poof') { bell(523, 0, 0.05); }
+  else if (k === 'pop') { [523, 659, 784].forEach((f, i) => bell(f, i * 0.12, 0.05)); }
+  else if (k === 'cut') { [659, 784, 988, 1175].forEach((f, i) => bell(f, i * 0.12, 0.05)); }
 } catch (e) {} };
 $('snd').addEventListener('click', () => { soundOn = !soundOn; $('snd').textContent = soundOn ? '\u266B' : '\u2715'; $('snd').setAttribute('aria-label', soundOn ? 'Sound is on' : 'Sound is off'); if (soundOn) sfx('flip'); });
 document.querySelector('.giftwrap input').addEventListener('change', (e) => { if (e.target.checked) sfx('pop'); });
@@ -386,7 +389,7 @@ const wall = [
   ['dressed.jpg', 'graduation', '50% 25%'], ['ride.jpg', 'niagara trip', '50% 35%'], ['mirror.jpg', 'two cuties, one mirror', '50% 12%'],
   ['coffee.jpg', 'coffee first', '50% 28%'], ['sunny.jpg', 'sunny days like this', '50% 32%'], ['store.jpg', 'mirror, mirror on the wall, who’s the cutest of them all?', '50% 40%']
 ];
-const strip = [['bottle.jpg', 'exhibit A: the taagubothu', '50% 30%'], ['hide.jpg', 'stop being shy, you cutie', '50% 62%'], ['tree.jpg', 'camera shy, as always', '50% 40%'], ['avatars.jpg', 'us, avatar edition', '50% 25%'], ['close.jpg', 'never growing up', '50% 40%']];
+const strip = [['bottle.jpg', 'exhibit A: the taagubothu', '50% 30%'], ['hide.jpg', 'stop being shy, you cutie', '50% 62%'], ['tree.jpg', 'camera shy, as always', '50% 40%'], ['avatars.jpg', 'us, avatar edition', '50% 25%']];
 const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const pol = ([f, c, p], i) => `<button class="pol" style="--r:${[-3, 2, -2, 3, -1.5, 2.5][i % 6]}deg" data-src="img/${f}" data-cap="${esc(c)}"><img src="img/${f}" alt="${esc(c)}" loading="lazy" style="object-position:${p}"><span>${esc(c)}</span></button>`;
 $('wall').innerHTML = wall.map(pol).join('');
