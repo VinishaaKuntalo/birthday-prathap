@@ -222,7 +222,8 @@ button{font:inherit;color:inherit}
 <path d="M44 160 q13 18 26 0 q13 18 26 0 q13 18 26 0 q13 18 26 0 q13 18 26 0 q13 18 26 0 q13 18 26 0 q13 18 26 0 V150 H44Z" fill="#C8283A"></path>
 <rect x="74" y="96" width="152" height="58" rx="8" fill="#FBF6EE"></rect>
 <path d="M74 104 q9 14 19 0 q9 14 19 0 q9 14 19 0 q9 14 19 0 q9 14 19 0 q9 14 19 0 q9 14 19 0 q9 14 19 0 V96 H74Z" fill="#C8283A"></path>
-<g fill="#C8283A"><circle cx="70" cy="200" r="4"></circle><circle cx="110" cy="214" r="4"></circle><circle cx="150" cy="198" r="4"></circle><circle cx="190" cy="214" r="4"></circle><circle cx="230" cy="200" r="4"></circle><circle cx="112" cy="132" r="3.5"></circle><circle cx="150" cy="138" r="3.5"></circle><circle cx="188" cy="132" r="3.5"></circle></g>
+<text x="150" y="206" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" font-weight="700" font-size="34" fill="#C9962F" stroke="#FFF1B0" stroke-width=".6">29</text>
+<g fill="#C8283A"><circle cx="70" cy="200" r="4"></circle><circle cx="110" cy="214" r="4"></circle><circle cx="190" cy="214" r="4"></circle><circle cx="230" cy="200" r="4"></circle><circle cx="112" cy="132" r="3.5"></circle><circle cx="150" cy="138" r="3.5"></circle><circle cx="188" cy="132" r="3.5"></circle></g>
 <g><rect x="111" y="56" width="7" height="40" rx="2" fill="#F3DCD6"></rect><rect x="146.5" y="50" width="7" height="46" rx="2" fill="#C8283A"></rect><rect x="182" y="56" width="7" height="40" rx="2" fill="#F3DCD6"></rect></g>
 <g class="flame"><path d="M114.5 54 C106 42 114.5 30 114.5 26 C114.5 30 123 42 114.5 54Z" fill="#F4A53C"></path><path d="M114.5 52 C111 46 114.5 40 114.5 37 C114.5 40 118 46 114.5 52Z" fill="#FFF1B0"></path></g>
 <g class="flame" style="animation-delay:.15s"><path d="M150 48 C141 36 150 24 150 20 C150 24 159 36 150 48Z" fill="#F4A53C"></path><path d="M150 46 C146.5 40 150 34 150 31 C150 34 153.5 40 150 46Z" fill="#FFF1B0"></path></g>
@@ -459,8 +460,8 @@ const cakeStep = () => {
     $('cakebtn').textContent = 'cut the cake'; confetti(70);
   } else if (stage === 1) {
     stage = 2; $('cake').classList.add('cut'); sfx('cut');
-    $('hint').textContent = 'happy birthday, Prathap. this slice is yours';
-    $('cakebtn').textContent = 'happy birthday!'; $('cakebtn').disabled = true; $('cakebtn').style.animation = 'none'; confetti(50);
+    $('hint').textContent = 'happy 29th, Prathap. this slice is yours';
+    $('cakebtn').textContent = 'happy 29th!'; $('cakebtn').disabled = true; $('cakebtn').style.animation = 'none'; confetti(50);
   }
 };
 $('cake').addEventListener('click', cakeStep); $('cakebtn').addEventListener('click', cakeStep);
